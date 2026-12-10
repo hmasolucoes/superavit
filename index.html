@@ -2,199 +2,157 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Superavit Contabilidade &amp; Assessoria</title>
-<meta name="description" content="Superavit Contabilidade &amp; Assessoria &middot; Barreiras - BA. WhatsApp, Instagram, avalia&ccedil;&atilde;o no Google, localiza&ccedil;&atilde;o e Pix.">
-<meta name="theme-color" content="#1B1D20">
+<meta name="description" content="Superavit Contabilidade &amp; Assessoria · Barreiras - BA. WhatsApp, Instagram, e-mail, avaliação no Google, Pix e localização.">
+<meta name="theme-color" content="#0c0d0f">
 <link rel="icon" href="img/icone.webp" type="image/webp">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
-<style>:root{--bg:#16181B;--ink:#F5F6F8;--y:#C5CBD3;--y2:#E8ECF1;--r:#5E636B;--mut:#BFC4CC;--line:rgba(197,203,211,.38)}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap">
+<style>
+:root{--bg:#0b0c0e;--ink:#f2f4f7;--mut:#a9afb8;--s1:#f4f6f9;--s2:#c9ced6;--s3:#8a9099;--s4:#5b6068;--gl:rgba(255,255,255,.06);--ln:rgba(214,219,227,.16)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{background:var(--bg);overflow-x:hidden}
-body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:radial-gradient(120% 50% at 50% 0,#5A5E65 0,#34373C 48%,#0C0D0F 100%)}
-.wrap{position:relative;max-width:480px;margin:0 auto;padding:0 20px 40px}
-.cover{position:relative;margin:0 -20px;aspect-ratio:822/616;overflow:hidden;border-radius:0 0 34px 34px;box-shadow:0 18px 36px rgba(0,0,0,.5)}
-.cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-
-.lg{position:relative;z-index:2;display:block;width:min(78%,330px);margin:-58px auto 0;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 16px 34px rgba(0,0,0,.55),0 0 0 3px var(--y)}
-.lg img{display:block;width:100%;height:auto}
-.hero{text-align:center;margin:20px 0 22px}
-.tag{margin:0;font:700 30px/1.05 "Barlow Condensed",Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--y)}
-.sub{margin:8px 0 0;color:var(--mut);font-size:13.5px;line-height:1.5}
-.btn{position:relative;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 12px;padding:14px 16px;border-radius:18px;text-decoration:none;color:#16181B;background:linear-gradient(180deg,#FFFDF5,#F6EBCB);border:1px solid var(--line);box-shadow:0 10px 22px rgba(0,0,0,.4),inset 0 1px 0 #fff;transition:transform .18s;cursor:pointer;font:inherit;text-align:left}
-.btn:hover{transform:translateY(-2px)}
-.btn:active{transform:scale(.985)}
-.ic{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid rgba(140,146,156,.25)}
-.ic svg{width:25px;height:25px}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:radial-gradient(90% 55% at 50% -8%,#3a3e45 0,#1b1d21 45%,var(--bg) 78%);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+/* fundo: textura de metal escovado desenhada 1 vez + brilho que passa devagar (só CSS) */
+.bgx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.tex{position:absolute;inset:0;background-size:520px 520px;background-repeat:repeat;opacity:.5;mix-blend-mode:screen;animation:drift 60s linear infinite}
+@keyframes drift{from{background-position:0 0}to{background-position:-520px -520px}}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,transparent 50%,rgba(0,0,0,.65))}
+.wrap{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:34px 18px 34px}
+/* entrada */
+.in{opacity:0;transform:translateY(14px);animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+/* topo */
+.hero{text-align:center}
+.plq{position:relative;margin:0 auto;padding:26px 22px 22px;border-radius:26px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));box-shadow:0 24px 50px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14)}
+.plq::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.4px;background:conic-gradient(from var(--a,0deg),#5b6068,#f4f6f9 10%,#8a9099 22%,#3a3e45 40%,#c9ced6 58%,#5b6068 72%,#ffffff 84%,#5b6068);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 9s linear infinite;pointer-events:none}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes rot{to{--a:360deg}}
+.lg{position:relative;display:block;width:100%;max-width:360px;margin:0 auto;aspect-ratio:1100/273}
+.lg img{display:block;width:100%;height:100%;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6))}
+.lg::after{content:"";position:absolute;inset:0;-webkit-mask:url(img/logo.webp) center/contain no-repeat;mask:url(img/logo.webp) center/contain no-repeat;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.95) 50%,transparent 58%);background-size:300% 100%;background-position:120% 0;animation:shine 6s ease-in-out 1.2s infinite;mix-blend-mode:screen}
+@keyframes shine{0%{background-position:120% 0}45%,100%{background-position:-20% 0}}
+.sub{margin:16px 0 0;color:var(--mut);font-size:13.5px;line-height:1.55}
+.sub b{display:block;color:var(--s1);font:700 12px/1 Montserrat,Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-bottom:8px}
+/* ícones tipo app */
+.apps{display:flex;justify-content:center;gap:22px;margin:24px 0 22px}
+.app{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12px;color:var(--s2);cursor:pointer;background:none;border:0;padding:0;font-family:inherit}
+.app i{position:relative;display:grid;place-items:center;width:62px;height:62px;border-radius:19px;background:linear-gradient(160deg,#2c2f35,#141518);box-shadow:0 12px 22px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.18),inset 0 -6px 12px rgba(0,0,0,.4);transition:transform .2s}
+.app i::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(160deg,rgba(255,255,255,.55),rgba(255,255,255,.05) 45%,rgba(255,255,255,.25));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.app svg{width:30px;height:30px}
+.app:hover i{transform:translateY(-3px)}
+.app:active i{transform:scale(.94)}
+/* cards de vidro */
+.card{position:relative;display:flex;align-items:center;gap:14px;width:100%;margin:0 0 14px;padding:16px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border:1px solid var(--ln);box-shadow:0 16px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:transform .2s,border-color .2s;overflow:hidden}
+.card:hover{transform:translateY(-2px);border-color:rgba(214,219,227,.32)}
+.card:active{transform:scale(.985)}
+.ic{flex:0 0 48px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.4)}
+.ic svg{width:27px;height:27px}
 .t{flex:1;min-width:0}
-.t b{display:block;font:600 16px Inter,sans-serif}
-.t span{display:block;margin-top:2px;font-size:12.5px;color:#4A4F57;overflow-wrap:anywhere}
-.go{font-size:20px;color:var(--r)}
-.main{color:#16181B;background:linear-gradient(180deg,#E8ECF1,#C5CBD3);border-color:#8E949D;box-shadow:0 12px 26px rgba(197,203,211,.28),inset 0 1px 0 rgba(255,255,255,.6)}
-.main .t span{color:#16181B}
-.main .ic{border-color:rgba(0,0,0,.12)}
-.copy{margin:20px 0 0;text-align:center;color:var(--mut);font-size:12px}
-.foot{margin-top:14px;padding-top:18px;border-top:1px solid var(--line);text-align:center;display:flex;flex-direction:column;gap:10px;align-items:center}
-.c{margin:0;color:var(--mut);font-size:12px;line-height:1.6}
-.cta{display:inline-block;margin-top:4px;padding:10px 18px;border-radius:12px;border:1px solid var(--y);color:var(--y);text-decoration:none;font-weight:600;font-size:13.5px}
-.cta:hover{background:var(--y);color:#16181B}
-a:focus-visible,button:focus-visible{outline:2px solid var(--y);outline-offset:3px}
-.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--y);color:#16181B;font-weight:600;padding:10px 18px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.t b{display:block;font:700 16px/1.2 Montserrat,Inter,sans-serif}
+.t span{display:block;margin-top:4px;font-size:12.8px;color:var(--mut);line-height:1.4}
+.go{flex:none;color:var(--s2);font-size:20px}
+/* Google em destaque */
+.gg{padding:18px 14px;border:0;gap:12px}
+.gg::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:conic-gradient(from var(--a,0deg),#4285F4,#34A853,#FBBC05,#EA4335,#4285F4);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 6s linear infinite;pointer-events:none}
+.gs{display:flex;align-items:center;gap:7px;margin-top:5px;font-size:12px;color:var(--mut);flex-wrap:wrap;row-gap:3px}
+.gs span{margin:0;display:block}
+.stars{display:flex!important;gap:1px}
+.stars svg{width:13px;height:13px}
+/* Pix */
+.pix .ic{background:#fff}
+.cp{flex:none;display:flex;align-items:center;gap:6px;padding:8px 11px;border-radius:11px;border:1px solid rgba(214,219,227,.35);color:var(--s1);font:600 12px Inter,sans-serif}
+.cp svg{width:15px;height:15px}
+.pix .t span{white-space:nowrap;font-size:12.3px;letter-spacing:-.01em}
+.pix{gap:12px}.pix .cp{padding:8px 9px}
+/* localização com foto */
+.loc{display:block;padding:0;margin:4px 0 14px}
+.ph{position:relative;aspect-ratio:971/696;overflow:hidden;background:#15171a}
+.ph img{display:block;width:100%;height:100%;object-fit:contain}
+.pin{position:absolute;left:14px;top:14px;z-index:1;display:flex;align-items:center;gap:7px;padding:7px 12px 7px 9px;border-radius:999px;background:rgba(12,13,15,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);font:600 11.5px Inter,sans-serif;letter-spacing:.04em;color:var(--s1)}
+.pin img{width:24px;height:24px}
+.lb{position:relative;z-index:1;padding:16px}
+.lb h3{margin:0;font:800 21px/1.15 Montserrat,Inter,sans-serif}
+.lb p{margin:6px 0 0;color:var(--s2);font-size:13.3px;line-height:1.45}
+.row{display:flex;gap:10px;margin-top:14px}
+.chip{flex:1;display:flex;align-items:center;gap:9px;padding:11px 12px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid var(--ln);font-size:12.3px;color:var(--s2);line-height:1.3}
+.chip svg{flex:none;width:18px;height:18px;color:var(--s1)}
+.chip b{display:block;color:var(--s1);font-weight:600;font-size:12.8px}
+.mapb{flex:none;display:flex;align-items:center;gap:7px;padding:0 16px;border-radius:14px;background:linear-gradient(180deg,#f4f6f9,#c9ced6);color:#16181b;font:700 13px Montserrat,Inter,sans-serif;box-shadow:0 8px 18px rgba(0,0,0,.4),inset 0 1px 0 #fff}
+.mapb img{width:28px;height:28px}
+/* propaganda HMA */
+.hma{position:relative;display:block;margin:26px 0 0;padding:18px 16px 16px;border-radius:20px;background:radial-gradient(120% 140% at 100% 0,rgba(0,140,255,.22),transparent 55%),linear-gradient(180deg,#0b1424,#070b12);overflow:hidden;box-shadow:0 18px 34px rgba(0,0,0,.5),0 0 28px rgba(0,150,255,.12)}
+.hma::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.3px;background:conic-gradient(from var(--a,0deg),rgba(0,120,255,.15),#2aa8ff 20%,#38e1ff 28%,rgba(0,120,255,.15) 45%,rgba(120,90,255,.6) 70%,rgba(0,120,255,.15));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:rot 7s linear infinite;pointer-events:none}
+.hk{display:inline-block;padding:4px 9px;border-radius:999px;background:rgba(56,225,255,.12);color:#7fe6ff;font:700 10px Montserrat,Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.hg{display:flex;align-items:center;gap:14px;margin-top:12px}
+.hg img{flex:none;width:96px;height:auto;filter:drop-shadow(0 0 12px rgba(0,160,255,.45))}
+.hg b{display:block;font:700 15.5px/1.25 Montserrat,Inter,sans-serif;color:#fff}
+.hg span{display:block;margin-top:4px;font-size:12.5px;color:#9fb6cf;line-height:1.4}
+.hb{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;padding:11px;border-radius:13px;background:linear-gradient(90deg,#0a6cff,#16b8ff);color:#fff;font:700 13.5px Montserrat,Inter,sans-serif;box-shadow:0 8px 20px rgba(0,120,255,.35)}
+.hma:active{transform:scale(.985)}
+/* reflexo só nos botões, igual ao da logo */
+.card::after,.hma::after,.app i::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.16) 50%,transparent);transform:translateX(-140%) skewX(-18deg);animation:bshine 6s ease-in-out infinite;pointer-events:none;z-index:2}
+.app i{overflow:hidden}
+.app:nth-child(2) i::after{animation-delay:.25s}.app:nth-child(3) i::after{animation-delay:.5s}
+.gg::after{animation-delay:.9s}.pix::after{animation-delay:1.2s}.loc::after{animation-delay:1.5s}.hma::after{animation-delay:1.8s}
+@keyframes bshine{0%,55%{transform:translateX(-140%) skewX(-18deg)}100%{transform:translateX(330%) skewX(-18deg)}}
+footer{margin-top:22px;text-align:center;color:var(--s3);font-size:11.5px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--s1);color:#16181b;font-weight:600;padding:10px 18px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s;z-index:60;box-shadow:0 10px 26px rgba(0,0,0,.5)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
-.rw{position:relative;margin:0 -14px}
-.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 14px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}
-.rail::-webkit-scrollbar{display:none}
-.rail.dg{scroll-snap-type:none;cursor:grabbing;user-select:none}
-.pc{position:relative;flex:none;width:176px;aspect-ratio:4/5;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:#34373C;border:1px solid var(--line);box-shadow:0 10px 20px rgba(0,0,0,.45);display:block;transition:transform .2s}
-.pc:hover{transform:translateY(-3px)}
-.pc img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
-.nv{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid var(--y);background:rgba(14,15,17,.92);color:var(--y);font:400 22px/1 Inter,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 3px}
-.nv:hover{background:var(--y);color:#16181B}
-.pv{left:20px}.nx{right:20px}
-@media(hover:none){.nv{display:none}}
-.igbox{position:relative;margin:0 0 14px;padding:14px 14px 4px;border-radius:24px;background:linear-gradient(180deg,#2E3135,#1A1C1F);border:1px solid var(--line);box-shadow:0 16px 32px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.14);overflow:hidden}
-.ighd{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;padding:0 2px 12px}
-.ighd .ic{flex:0 0 44px;width:44px;height:44px;background:#fff}
-.ighd .ic svg{width:24px;height:24px}
-.ighd .t b{font-size:16px}.ighd .t span{font-size:13px;color:#DDE1E7}
-.ighd .go{font-size:20px;color:var(--y)}
-.ov{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(4,4,5,.78);opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s}
-.ov.on{opacity:1;visibility:visible}
-.card{position:relative;width:100%;max-width:420px;max-height:calc(100vh - 40px);overflow:auto;padding:20px 16px 16px;border-radius:24px;background:linear-gradient(180deg,#2A2D31,#141517);border:1px solid var(--y);box-shadow:0 24px 60px rgba(0,0,0,.6);transform:translateY(16px) scale(.97);transition:transform .22s}
-.ov.on .card{transform:none}
-.card h2{margin:0 36px 4px 4px;font:700 24px/1.1 "Barlow Condensed",Inter,sans-serif;letter-spacing:.03em;text-transform:uppercase;color:var(--y)}
-.card p{margin:0 4px 14px;color:var(--mut);font-size:13px}
-.x{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:1px solid var(--y);background:rgba(0,0,0,.25);color:var(--y);font:400 20px/1 Inter,sans-serif;cursor:pointer;display:grid;place-items:center;padding:0 0 2px}
-.wr{display:flex;align-items:center;gap:12px;margin:0 0 9px;padding:10px 12px;border-radius:16px;text-decoration:none;color:#16181B;background:linear-gradient(180deg,#FFFDF5,#F6EBCB);border:1px solid var(--line)}
-.wr .ic{flex:0 0 40px;width:40px;height:40px}
-.wr .ic svg{width:22px;height:22px}
-.wr .t b{font-size:15px}
-.wr:active{transform:scale(.985)}
-.fc{display:block;width:100%;margin-top:6px;padding:12px;border-radius:14px;border:1px solid var(--y);background:transparent;color:var(--y);font:600 14px Inter,sans-serif;cursor:pointer}
-.fc:hover{background:var(--y);color:#16181B}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-/* vidro 3D */
-.btn,.wr{overflow:hidden;color:#16181B;background:linear-gradient(180deg,rgba(255,255,255,.78) 0,rgba(255,255,255,.58) 48%,rgba(255,255,255,.5) 52%,rgba(255,255,255,.66) 100%);border:1px solid rgba(255,255,255,.85);box-shadow:0 14px 26px rgba(0,0,0,.5),0 3px 0 rgba(0,0,0,.25),inset 0 1.5px 0 rgba(255,255,255,.75),inset 0 -10px 18px rgba(40,42,46,.18),inset 0 0 0 1px rgba(255,255,255,.06)}
-.btn::before,.wr::before{content:"";position:absolute;left:3px;right:3px;top:2px;height:44%;border-radius:16px 16px 50% 50%/16px 16px 14px 14px;background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,0));pointer-events:none}
-.btn::after{content:"";position:absolute;top:0;bottom:0;left:0;width:38%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:translateX(-160%) skewX(-18deg);animation:shn 5s ease-in-out infinite;pointer-events:none;will-change:transform}
-@keyframes shn{0%,62%{transform:translateX(-160%) skewX(-18deg)}100%{transform:translateX(340%) skewX(-18deg)}}
-.btn:nth-of-type(2)::after{animation-delay:.5s}.btn:nth-of-type(3)::after{animation-delay:1s}.btn:nth-of-type(4)::after{animation-delay:1.5s}
-.btn:active,.wr:active{transform:translateY(2px) scale(.985);box-shadow:0 8px 16px rgba(0,0,0,.5),inset 0 1.5px 0 rgba(255,255,255,.6),inset 0 -6px 12px rgba(0,0,0,.25)}
-.btn .t,.btn .ic,.btn .go,.wr .t,.wr .ic,.wr .go{position:relative;z-index:1}
-.t b{color:#16181B}
-.t span{color:#4A4F57}
-.go{color:#5E636B}
-.ic{border:1px solid rgba(255,255,255,.9);box-shadow:0 4px 8px rgba(0,0,0,.35),inset 0 -3px 5px rgba(0,0,0,.12)}
-.main{background:linear-gradient(180deg,rgba(235,255,242,.85) 0,rgba(190,245,210,.62) 48%,rgba(150,235,180,.55) 52%,rgba(170,240,195,.72) 100%);border-color:rgba(220,255,232,.9);box-shadow:0 14px 28px rgba(0,0,0,.5),0 0 22px rgba(37,211,102,.22),0 3px 0 rgba(0,0,0,.25),inset 0 1.5px 0 rgba(255,255,255,.8),inset 0 -10px 18px rgba(0,90,40,.18)}
-.main .t span{color:#16181B}.main .ic{border-color:rgba(255,255,255,.7)}
-.btn.g{background:#fff;border:1px solid #fff;box-shadow:0 14px 26px rgba(0,0,0,.5),0 3px 0 rgba(0,0,0,.18),inset 0 -8px 14px rgba(0,0,0,.08)}
-.btn.g::before{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,0))}
-.btn.g::after{background:linear-gradient(100deg,transparent,rgba(140,146,156,.10),transparent)}
-.btn.g .t b{color:#16181B;text-shadow:none}.btn.g .t span{color:#4A4F57}.btn.g .go{color:var(--r)}
-.btn.g .ic{border-color:rgba(0,0,0,.08);box-shadow:0 3px 6px rgba(0,0,0,.15)}
-.wr .t b{color:#fff}.wr .t span{color:#4A4F57}
-@media(prefers-reduced-motion:reduce){.btn::after{animation:none;display:none}}
-/* botoes brancos; reflexo e brilho so no Google */
-.btn:not(.g),.wr,.main{background:#fff;border:1px solid #fff;color:#16181B;box-shadow:0 12px 24px rgba(0,0,0,.45),0 3px 0 rgba(0,0,0,.18),inset 0 -6px 12px rgba(0,0,0,.06)}
-.btn:not(.g)::before,.btn:not(.g)::after,.wr::before{display:none;animation:none}
-.main .t span{color:#4A4F57}
-/* capsula de vidro (Google) */
-.btn{border-radius:40px;padding:14px 20px 14px 16px}
-.btn.g{background:linear-gradient(180deg,#fff 0,#F4F7F9 55%,#fff 100%);border:1px solid rgba(255,255,255,.95);box-shadow:0 14px 26px rgba(0,0,0,.5),0 3px 0 rgba(0,0,0,.2),inset 0 0 0 2px rgba(150,165,175,.35),inset 0 -10px 16px rgba(120,135,150,.22),inset 0 8px 10px rgba(255,255,255,.9)}
-.btn.g::before{display:block;left:22px;right:30px;top:9px;height:7px;border-radius:7px;background:rgba(255,255,255,.95);box-shadow:0 0 0 1px rgba(160,175,185,.18);opacity:.95}
-.btn.g .gl{position:absolute;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#fff 0,#fff 35%,rgba(255,255,255,0) 72%)}
-.btn.g .gl.a{left:16px;top:9px;width:20px;height:11px;transform:rotate(-14deg)}
-.btn.g .gl.b{right:20px;bottom:8px;width:22px;height:13px;transform:rotate(-24deg);box-shadow:0 0 6px rgba(255,255,255,.9)}
-.ighd{background:#fff;border-radius:40px;padding:8px 16px 8px 8px;margin:0 0 12px;box-shadow:0 6px 14px rgba(0,0,0,.35),inset 0 -6px 10px rgba(120,135,150,.15)}
-.ighd .t b{color:#16181B;text-shadow:none}.ighd .t span{color:#4A4F57}.ighd .go{color:#5E636B}
-.ighd .ic{box-shadow:0 3px 6px rgba(0,0,0,.18);border:1px solid rgba(0,0,0,.06)}
-/* degradê de opacidade: do WhatsApp pra baixo */
-.btn.f1{background:rgba(255,255,255,.84);border-color:rgba(255,255,255,.8)}
-.btn.f2{background:rgba(255,255,255,.5);border-color:rgba(255,255,255,.5);box-shadow:0 12px 24px rgba(0,0,0,.5),0 3px 0 rgba(0,0,0,.2)}
-.btn.f3{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25)}
-.btn.f3 .t b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}.btn.f3 .t span{color:#DDE1E7}.btn.f3 .go{color:#fff}
-/* todos iguais ao Pix */
-.btn.g,.btn.f1,.btn.f2,.btn.f3,.btn.main,.ighd{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);box-shadow:0 14px 26px rgba(0,0,0,.6),0 4px 0 rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.25)}
-.btn.g::before,.btn.g::after,.btn.g .gl{display:none;animation:none}
-.btn.g .t b,.btn.f1 .t b,.btn.f2 .t b,.ighd .t b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
-.btn.g .t span,.btn.f1 .t span,.btn.f2 .t span,.main .t span,.ighd .t span{color:#DDE1E7}
-.btn.g .go,.btn.f1 .go,.btn.f2 .go,.ighd .go{color:#fff}
-.igbox .ighd{margin:0 0 12px}
-/* so o Google branco puro */
-.btn.g{background:#fff;border:1px solid #fff;box-shadow:0 14px 26px rgba(0,0,0,.5),0 4px 0 rgba(0,0,0,.25)}
-.btn.g .t b{color:#16181B;text-shadow:none}.btn.g .t span{color:#4A4F57}.btn.g .go{color:#5E636B}
-/* brilho suave e lento, defasado 1s entre botões */
-@keyframes shn2{0%,25%{transform:translateX(-170%) skewX(-18deg)}100%{transform:translateX(380%) skewX(-18deg)}}
-.btn.g::after,.btn.f1::after,.btn.f2::after,.btn.f3::after{display:block;content:"";position:absolute;top:0;bottom:0;left:0;width:34%;pointer-events:none;will-change:transform;transform:translateX(-170%) skewX(-18deg);animation:shn2 2.5s ease-in-out infinite both;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent)}
-.btn.g::after{background:linear-gradient(100deg,transparent,rgba(170,180,190,.4),transparent);animation-delay:0s}
-.btn.f1::after{animation-delay:1s}.btn.f2::after{animation-delay:2s}.btn.f3::after{animation-delay:3s}
-@media(prefers-reduced-motion:reduce){.btn.g::after,.btn.f1::after,.btn.f2::after,.btn.f3::after{display:none}}
-.btn.main .go,.btn.f1 .go{color:#fff}
-.card .wr .t b{color:#16181B;text-shadow:none}.card .wr .t span{color:#4A4F57}.card .wr .go{color:#5E636B}
-.gd{display:flex;gap:10px;margin:26px 0 6px}.gd a,.gd span{flex:1 1 0;min-width:0;display:block;aspect-ratio:16/10;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.16);box-shadow:0 6px 14px rgba(0,0,0,.35)}.gd img{display:block;width:100%;height:100%;object-fit:cover}
-.btn.f4{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22)}
-.btn.f4 .t b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}.btn.f4 .t span{color:#DDE1E7}.btn.f4 .go{color:#fff}
-.btn.nl{cursor:default}.btn.nl:hover{transform:none}
-.igbox{padding:8px 8px 8px}.igbox .ighd{margin:0}
-.lg{padding:14px 16px}
-.cover{aspect-ratio:1160/680}
-.cover img{object-position:50% 50%}
-.tag{font-size:27px}
-
-/* ===== v2: palco, textura, brilho lento ===== */
-html{background:#121315}
-body{background:radial-gradient(130% 55% at 50% 0,#4d5055 0,#2a2c30 42%,#141517 100%),#141517;position:relative}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:repeating-linear-gradient(112deg,rgba(255,255,255,.028) 0 1px,transparent 1px 5px),repeating-linear-gradient(112deg,rgba(0,0,0,.09) 0 2px,transparent 2px 9px)}
-body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.16;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.wrap{z-index:1;padding-top:26px}
-.stage{position:relative;margin:0 -20px;padding:38px 20px 8px;text-align:center;perspective:900px;overflow:hidden}
-.stage::before{content:"";position:absolute;left:50%;top:-30px;width:150%;height:280px;transform:translateX(-50%);background:conic-gradient(from 180deg at 50% 0,transparent 160deg,rgba(255,255,255,.13) 180deg,transparent 200deg);filter:blur(10px);pointer-events:none}
-.stage::after{content:"";display:none;position:absolute;left:50%;bottom:6px;width:86%;height:58px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(235,240,247,.5),rgba(180,188,200,.16) 55%,transparent 75%);pointer-events:none}
-.lw{position:relative;width:min(92%,430px);margin:0 auto;padding-bottom:30px}.plat{position:absolute;left:50%;bottom:6px;width:100%;height:22px;transform:translateX(-50%);border-radius:50%;background:linear-gradient(180deg,#8d9199,#3a3d42);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 10px 24px rgba(0,0,0,.65),0 0 36px rgba(210,218,230,.25);pointer-events:none}
-.logo3d{position:relative;z-index:2;display:block;width:100%;height:auto;margin:0 auto;transform-style:preserve-3d;animation:flt 7s ease-in-out infinite;filter:drop-shadow(0 1px 0 #6b7078) drop-shadow(0 2px 0 #3d4045) drop-shadow(0 12px 12px rgba(0,0,0,.6)) drop-shadow(0 0 22px rgba(220,228,240,.2));}
-@keyframes flt{0%,100%{transform:translateY(0) rotateX(3deg) rotateY(-3.5deg)}50%{transform:translateY(-6px) rotateX(1deg) rotateY(3.5deg)}}
-.sub{position:relative;z-index:2;margin:18px auto 0;max-width:330px;color:#D2D7DE;font-size:13.5px;line-height:1.55;text-shadow:0 1px 2px rgba(0,0,0,.6)}
-.top{display:flex;justify-content:center;gap:18px;margin:22px 0 22px}
-.ico{position:relative;overflow:hidden;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #fff;box-shadow:0 12px 22px rgba(0,0,0,.55),0 3px 0 rgba(0,0,0,.3),0 0 0 4px rgba(255,255,255,.1),inset 0 -6px 10px rgba(120,130,145,.25);text-decoration:none;transition:transform .18s}
-.ico:hover{transform:translateY(-3px)}.ico:active{transform:translateY(2px) scale(.97)}
-.ico svg{width:30px;height:30px}
-.ico::after{content:"";position:absolute;top:0;bottom:0;left:0;width:40%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(150,160,175,.45),transparent);transform:translateX(-170%) skewX(-18deg);animation:shn3 8s ease-in-out infinite both}
-.ico:nth-child(2)::after{animation-delay:1.6s}.ico:nth-child(3)::after{animation-delay:3.2s}
-@keyframes shn3{0%,60%{transform:translateX(-170%) skewX(-18deg)}100%{transform:translateX(380%) skewX(-18deg)}}
-.btn.g::after,.btn.f1::after,.btn.f2::after,.btn.f3::after{animation:shn3 8s ease-in-out infinite both!important;width:34%}
-.btn.g::after{animation-delay:0s!important}.btn.f3::after{animation-delay:2s!important}.btn.f2::after{animation-delay:4s!important}
-.list{display:flex;flex-direction:column}
-.btn.loc{min-height:104px;padding:0;overflow:hidden;background:#1a1c1f;border:1px solid rgba(255,255,255,.28);gap:0;align-items:stretch}
-.btn.loc .bgi{position:absolute;inset:0;z-index:0;background:url(img/loc.webp) center/cover;filter:saturate(.85) contrast(1.05)}
-.btn.loc::before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;height:auto;inset:0;border-radius:inherit;z-index:1;background:linear-gradient(90deg,rgba(14,15,17,.94) 0,rgba(14,15,17,.82) 50%,rgba(14,15,17,.5) 100%);display:block!important;pointer-events:none}
-.btn.loc .in{position:relative;z-index:2;display:flex;align-items:center;gap:14px;width:100%;padding:14px 20px 14px 16px}
-.btn.loc .t b{color:#fff}.btn.loc .t span{color:#E3E7EC}.btn.loc .go{color:#fff}
-@media(prefers-reduced-motion:reduce){.logo3d{animation:none}.ico::after{display:none}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--s2);outline-offset:3px}
+@media(max-width:360px){.apps{gap:14px}.app i{width:56px;height:56px}.row{flex-wrap:wrap}.mapb{flex:1 1 100%;justify-content:center;padding:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div class="bgx" aria-hidden="true"><div class="tex" id="tex"></div><div class="vig"></div></div>
 <main class="wrap">
-<header class="stage"><div class="lw"><img class="logo3d" src="img/logo.webp?v=3" alt="Superavit Contabilidade e Assessoria" width="1100" height="273" fetchpriority="high"><i class="plat"></i></div><p class="sub">Centro - Barreiras - BA &middot; Atendimento de Segunda a Sexta em hor&aacute;rio comercial.</p></header>
-<nav class="top" aria-label="Contatos">
-<a class="ico" href="https://www.instagram.com/superavitba/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".4" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#igg)" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="url(#igg)" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.2" fill="url(#igg)"/></svg></a>
-<a class="ico" href="https://wa.me/5577988842230" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M12.04 2a9.9 9.9 0 0 0-8.5 14.9L2 22l5.25-1.38A9.9 9.9 0 1 0 12.04 2Zm5.8 14.15c-.25.7-1.45 1.33-2 1.4-.52.08-1.17.1-1.88-.12a17 17 0 0 1-1.7-.63c-3-1.3-4.95-4.32-5.1-4.52-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.17 1.03-2.46.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.52.25.6.85 2.07.92 2.22.08.15.12.33.03.52-.1.2-.15.32-.3.5l-.45.52c-.15.15-.3.3-.13.6.17.3.77 1.27 1.65 2.05 1.13 1 2.1 1.32 2.4 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.7.8 2 .95.3.15.5.22.57.35.08.12.08.72-.17 1.42Z"/></svg></a>
+<header class="hero">
+<div class="plq in"><span class="lg"><img src="img/logo.webp" alt="Superavit Contabilidade e Assessoria" width="1100" height="273" fetchpriority="high"></span></div>
+<p class="sub in" style="animation-delay:.12s">Seu negócio em ordem,<br>com quem entende de verdade!<br>Centro · Barreiras - BA</p>
+</header>
+
+<nav class="apps in" style="animation-delay:.22s" aria-label="Contatos">
+<a class="app" href="https://wa.me/5577988842230" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25D366" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i>WhatsApp</a>
+<a class="app" href="https://www.instagram.com/superavitba/" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".4" stop-color="#FA7E1E"/><stop offset=".65" stop-color="#D62976"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><path fill="url(#igg)" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></i>Instagram</a>
+<a class="app" id="mail" href="#" data-mail=""><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#e9edf2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></i>E-mail</a>
 </nav>
-<div class="list">
-<a class="btn g" href="https://search.google.com/local/writereview?placeid=ChIJUVnapqOKXwcRQTVy7th-abs" target="_blank" rel="noopener"><i class="gl a"></i><i class="gl b"></i><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></span><div class="t"><b>Avalie no Google</b><span>Sua opini&atilde;o fortalece o nosso trabalho</span></div><span class="go">&rarr;</span></a>
-<button class="btn f3" type="button" id="pix" data-k="58249208000129"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#32BCAD" d="M5.283 18.36a3.5 3.5 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.5 3.5 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.5 3.5 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.5 3.5 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.48 2.48 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.48 2.48 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.48 2.48 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.48 2.48 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg></span><div class="t"><b>Chave Pix</b><span>CNPJ 58.249.208/0001-29 &middot; Toque para copiar</span></div><span class="go"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg></span></button>
-<a class="btn f2 loc" href="https://www.google.com/maps/search/?api=1&amp;query=Superavit+Contabilidade+%26+Assessoria&amp;query_place_id=ChIJUVnapqOKXwcRQTVy7th-abs" target="_blank" rel="noopener"><span class="bgi"></span><div class="in"><span class="ic"><img src="img/maps.webp" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:contain"></span><div class="t"><b>Localiza&ccedil;&atilde;o</b><span>R. An&iacute;bal Alves Barbosa, 491 &middot; Centro</span></div><span class="go">&rarr;</span></div></a>
-</div>
-<p class="copy">&copy; Superavit Contabilidade &amp; Assessoria</p>
-<footer class="foot">
-<p class="c"><a class="hmal" href="https://wa.me/5577999735965?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20da%20Superavit%20Contabilidade%20e%20gostaria%20de%20saber%20os%20valores" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;font-weight:700">HMA Solu&ccedil;&otilde;es Digitais</a></p>
-</footer>
+
+<a class="card gg in" style="animation-delay:.32s" href="https://search.google.com/local/writereview?placeid=ChIJUVnapqOKXwcRQTVy7th-abs" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></span><div class="t"><b>Avalie no Google</b><div class="gs"><span class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC05" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC05" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC05" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC05" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FBBC05" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></svg></span><span>Sua opinião é muito importante</span></div></div></a>
+
+<button class="card pix in" style="animation-delay:.4s" type="button" id="pix" data-k="58249208000129"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#32BCAD" d="M5.283 18.36a3.5 3.5 0 0 0 2.493-1.032l3.6-3.6a.684.684 0 0 1 .946 0l3.613 3.613a3.5 3.5 0 0 0 2.493 1.032h.71l-4.56 4.56a3.647 3.647 0 0 1-5.156 0L4.85 18.36ZM18.428 5.627a3.5 3.5 0 0 0-2.493 1.032l-3.613 3.614a.67.67 0 0 1-.946 0l-3.6-3.6A3.5 3.5 0 0 0 5.283 5.64h-.434l4.573-4.572a3.646 3.646 0 0 1 5.156 0l4.559 4.559ZM1.068 9.422 3.79 6.699h1.492a2.48 2.48 0 0 1 1.744.722l3.6 3.6a1.73 1.73 0 0 0 2.443 0l3.614-3.613a2.48 2.48 0 0 1 1.744-.723h1.767l2.737 2.737a3.646 3.646 0 0 1 0 5.156l-2.736 2.736h-1.768a2.48 2.48 0 0 1-1.744-.722l-3.613-3.613a1.77 1.77 0 0 0-2.444 0l-3.6 3.6a2.48 2.48 0 0 1-1.744.722H3.791l-2.723-2.723a3.646 3.646 0 0 1 0-5.156"/></svg></span><div class="t"><b>Chave Pix</b><span>CNPJ 58.249.208/0001-29</span></div><span class="cp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></svg>Copiar</span></button>
+
+<a class="card loc in" style="animation-delay:.48s" href="https://www.google.com/maps/search/?api=1&amp;query=Superavit+Contabilidade+%26+Assessoria&amp;query_place_id=ChIJUVnapqOKXwcRQTVy7th-abs" target="_blank" rel="noopener">
+<div class="ph"><img src="img/fachada.webp" alt="Fachada da Superavit Contabilidade" width="971" height="696" loading="lazy"><span class="pin"><img src="img/maps.webp" alt="">NOSSO ESCRITÓRIO</span></div>
+<div class="lb"><h3>Venha nos visitar</h3><p>R. Aníbal Alves Barbosa, 491 · Centro<br>Barreiras - BA</p>
+<div class="row"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>Seg. a sex.</b>Horário comercial</span></span><span class="mapb"><img src="img/maps.webp" alt="">Como chegar</span></div></div>
+</a>
+
+<a class="hma in" style="animation-delay:.56s" href="https://hmasolucoes.github.io/hma-links/" target="_blank" rel="noopener"><span class="hk">Página criada pela HMA</span>
+<div class="hg"><img src="img/hma.png" alt="HMA Soluções Digitais" width="640" height="264"><div><b>Quer uma página assim para o seu negócio?</b><span>Hub de links, sites, displays NFC e Google Meu Negócio.</span></div></div>
+<span class="hb">Conhecer a HMA &rarr;</span></a>
+
+<footer>© Superavit Contabilidade &amp; Assessoria</footer>
 </main>
-<div class="toast" id="ts" role="status">Chave Pix copiada!</div>
-<script>(function(){var ac;document.addEventListener('pointerdown',function(ev){if(!ev.target.closest('.btn,.ico,.cta,.pc,.nv,.ighd,.wr,.x,.fc,.hmal'))return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.setValueAtTime(2400,t);g.gain.setValueAtTime(.18,t);g.gain.exponentialRampToValueAtTime(.001,t+.02);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.025)}catch(x){}});
-})();</script>
-<script>(function(){var b=document.getElementById('pix'),ts=document.getElementById('ts');
-function ok(){ts.classList.add('on');setTimeout(function(){ts.classList.remove('on')},1800)}
-b.addEventListener('click',function(){var k=b.dataset.k;function fb(){var a=document.createElement('textarea');a.value=k;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();ok()}
-if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(k).then(ok,fb)}else fb()});})();</script>
+<div class="toast" id="ts" role="status"></div>
+<script>
+(function(){
+var ts=document.getElementById('ts');
+function toast(m){ts.textContent=m;ts.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){ts.classList.remove('on')},1900)}
+var b=document.getElementById('pix');
+b.addEventListener('click',function(){var k=b.dataset.k;function ok(){toast('Chave Pix copiada!')}
+function fb(){var a=document.createElement('textarea');a.value=k;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();ok()}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(k).then(ok,fb)}else fb()});
+var m=document.getElementById('mail');
+if(m.dataset.mail){m.href='mailto:'+m.dataset.mail}else{m.addEventListener('click',function(e){e.preventDefault();toast('E-mail em breve')})}
+/* textura de metal escovado: desenhada uma vez só */
+try{var c=document.createElement('canvas'),S=520;c.width=c.height=S;var x=c.getContext('2d');
+for(var i=0;i<900;i++){var y=Math.random()*S,a=Math.random()*.05+.01,l=60+Math.random()*260,x0=Math.random()*S;x.strokeStyle='rgba(220,226,235,'+a+')';x.lineWidth=Math.random()<.85?.6:1.1;x.beginPath();x.moveTo(x0,y);x.lineTo(x0+l,y+l*.18);x.stroke();if(x0+l>S){x.beginPath();x.moveTo(x0-S,y);x.lineTo(x0-S+l,y+l*.18);x.stroke()}}
+for(i=0;i<1400;i++){x.fillStyle='rgba(255,255,255,'+(Math.random()*.06)+')';x.fillRect(Math.random()*S,Math.random()*S,1,1)}
+document.getElementById('tex').style.backgroundImage='url('+c.toDataURL()+')'}catch(e){}
+})();
+</script>
 </body>
 </html>
